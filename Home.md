@@ -25,7 +25,7 @@ Pour rassurer les utilisateurs sur la flexibilité du script, `pyLogBook` a ét�
 
 ## 🧭 Sommaire de la Documentation
 
-### 💻 [1. Guide d'Installation Généraliste](https://github.com/Anthony-F4NST/pyLogBook-HAMRADIO/wiki/Installation%E2%80%90Generale)
+### 💻 [1. Guide d'Installation Généraliste](installation)
 Comment déployer et lancer les deux versions du script en quelques secondes sur votre système (Linux, Windows, BSD), avec la gestion des prérequis minimaux (`python3` et `python3-tk` pour la version graphique).
 
 ### 🛠️ [2. Optimisations Spécifiques & Retours d'Expérience](Optimisations-Systemes)
