@@ -44,4 +44,4 @@ Au premier démarrage, l'application génère automatiquement `logbook_config.tx
 ---
 
 ## 🚀 Prochaine étape
-👉 **[[2. Optimisations Spécifiques & Retours d'Expérience](optimisation]**
+👉 **[[2. Optimisations Spécifiques & Retours d'Expérience](optimisation)]**
